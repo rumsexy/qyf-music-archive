@@ -1,5 +1,5 @@
 ﻿/* 千亿分之一 · 音乐档案 —— 离线缓存 Service Worker */
-const CACHE = 'qyf-music-archive-v2';
+const CACHE = 'qyf-music-archive-v3';
 const CORE = [
   './',
   './index.html',
@@ -36,14 +36,17 @@ self.addEventListener('fetch', (event) => {
 
   // 页面导航：网络优先，离线时回退到缓存的 index.html。
   if (request.mode === 'navigate') {
+    const isIndex = url.pathname.endsWith('/') || url.pathname.endsWith('/index.html');
     event.respondWith(
       fetch(request)
         .then((response) => {
-          const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put('./index.html', copy)).catch(() => {});
+          if (isIndex) {
+            const copy = response.clone();
+            caches.open(CACHE).then((cache) => cache.put('./index.html', copy)).catch(() => {});
+          }
           return response;
         })
-        .catch(() => caches.match('./index.html'))
+        .catch(() => caches.match(request).then((hit) => hit || caches.match('./index.html')))
     );
     return;
   }
