@@ -4676,6 +4676,8 @@ h1, h2, h3, h4, p { margin-top: 0; }
 }
 </style>
 <style id="shoot-style">#toastContainer,#poolFallbackNotice,#storageWarning{display:none!important}</style>
+<style id="shoot-boot-style">html.shoot-booting body{visibility:hidden}</style>
+<script>document.documentElement.classList.add('shoot-booting');window.setTimeout(function(){document.documentElement.classList.remove('shoot-booting')},8000);</script>
 </head>
 <body>
 <a class="skip-link" href="#mainContent">跳至主内容</a>
@@ -7878,7 +7880,7 @@ if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
   });
 }
 </script>
-<script src="shoot.js" defer></script>
+<script src="shoot.js?v=20261210" defer></script>
 </body>
 </html>
 

@@ -63,6 +63,7 @@
   let ready = false;
   let forcedCard = null;
   let installed = false;
+  let booting = false;
 
   const normalize = (value) => String(value || '').replace(/[\s·・…]/g, '');
 
@@ -235,13 +236,21 @@
   }
 
   function boot() {
-    if (ready) return;
-    ready = true;
-    persist = function shootPersist() { return true; };
-    injectGuests();
-    resetState();
-    install();
-    console.info('[shoot] ready — single draw sequence: 小幸运 → 慢慢喜欢你 → 遇见 → 给我一首歌的时间');
+    if (ready || booting) return;
+    booting = true;
+    try {
+      persist = function shootPersist() { return true; };
+      injectGuests();
+      resetState();
+      install();
+      ready = true;
+      console.info('[shoot] ready — single draw sequence: 小幸运 → 慢慢喜欢你 → 遇见 → 给我一首歌的时间');
+    } catch (error) {
+      console.error('[shoot] boot failed', error);
+    } finally {
+      booting = false;
+      document.documentElement.classList.remove('shoot-booting');
+    }
   }
 
   function waitForGame() {
@@ -257,6 +266,19 @@
     }, 100);
   }
 
+
+  function blockEarlyDraw(event) {
+    if (ready) return;
+    const target = event.target instanceof Element
+      ? event.target.closest('#drawSingle, #packButton, #drawFive')
+      : null;
+    if (!target) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    event.stopPropagation();
+  }
+
+  document.addEventListener('click', blockEarlyDraw, true);
   waitForGame();
 
   window.__shoot = {
