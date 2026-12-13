@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T13:52:41Z",
-  "source": "跨时代精选 102 首 + SP 隐藏款 · iTunes 专辑封面与 30 秒预览 · 网易云/酷狗临时试听 · 本地 SP 剪辑 · 项目内六维评分",
+  "generated_at": "2026-12-11T02:17:24Z",
+  "source": "跨时代精选 99 首 + SP 隐藏款 · iTunes 专辑封面与 30 秒预览 · 网易云/酷狗临时试听 · 本地 SP 剪辑 · 项目内六维评分",
   "songs": [
     {
       "id": "bb-ed73b53b913f",
@@ -843,41 +843,6 @@
       "pack": "cn"
     },
     {
-      "id": "bb-d0ef6307dd8f",
-      "title": "南山南",
-      "artist": "马頔",
-      "year": 2014,
-      "genre": "华语流行",
-      "tags": [
-        "华语",
-        "流行",
-        "现代热单",
-        "六维精选",
-        "preview:itunes"
-      ],
-      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/1f/38/2d1f389f-77d3-ab1b-d139-60982cea4937/25UMGIM42195.rgb.jpg/600x600bb.jpg",
-      "coverColor": [
-        "#12221e",
-        "#62c9a7"
-      ],
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/f1/5a/07f15aaf-9d68-daed-7c70-c9e2904c1d6f/mzaf_7046538232798178206.plus.aac.p.m4a",
-      "preview_source": "itunes",
-      "dimensions": {
-        "popularity": 95,
-        "influence": 90,
-        "awards": 90,
-        "sales": 94,
-        "charts": 93,
-        "longevity": 91
-      },
-      "dimension_score": 92.17,
-      "rank": 25,
-      "rarity": "SR",
-      "rarity_reason": "六维综合 92.17，卡池第 25；传唱 95 / 影响 90 / 奖项 90 / 销量 94 / 榜单 93 / 持久 91。",
-      "influence_score": 92.17,
-      "pack": "cn"
-    },
-    {
       "id": "bb-9118aef7a7f9",
       "title": "月半小夜曲",
       "artist": "李克勤",
@@ -906,9 +871,9 @@
         "longevity": 92
       },
       "dimension_score": 92.17,
-      "rank": 26,
+      "rank": 25,
       "rarity": "SR",
-      "rarity_reason": "六维综合 92.17，卡池第 26；传唱 91 / 影响 93 / 奖项 91 / 销量 93 / 榜单 93 / 持久 92。",
+      "rarity_reason": "六维综合 92.17，卡池第 25；传唱 91 / 影响 93 / 奖项 91 / 销量 93 / 榜单 93 / 持久 92。",
       "influence_score": 92.17,
       "pack": "cn"
     },
@@ -941,9 +906,9 @@
         "longevity": 93
       },
       "dimension_score": 92.17,
-      "rank": 27,
+      "rank": 26,
       "rarity": "SR",
-      "rarity_reason": "六维综合 92.17，卡池第 27；传唱 95 / 影响 94 / 奖项 89 / 销量 91 / 榜单 91 / 持久 93。",
+      "rarity_reason": "六维综合 92.17，卡池第 26；传唱 95 / 影响 94 / 奖项 89 / 销量 91 / 榜单 91 / 持久 93。",
       "influence_score": 92.17,
       "pack": "cn"
     },
@@ -976,9 +941,9 @@
         "longevity": 92
       },
       "dimension_score": 92.17,
-      "rank": 28,
+      "rank": 27,
       "rarity": "SR",
-      "rarity_reason": "六维综合 92.17，卡池第 28；传唱 95 / 影响 91 / 奖项 91 / 销量 94 / 榜单 90 / 持久 92。",
+      "rarity_reason": "六维综合 92.17，卡池第 27；传唱 95 / 影响 91 / 奖项 91 / 销量 94 / 榜单 90 / 持久 92。",
       "influence_score": 92.17,
       "pack": "cn"
     },
@@ -1011,9 +976,9 @@
         "longevity": 91
       },
       "dimension_score": 92.0,
-      "rank": 29,
+      "rank": 28,
       "rarity": "SR",
-      "rarity_reason": "六维综合 92.00，卡池第 29；传唱 95 / 影响 89 / 奖项 89 / 销量 94 / 榜单 94 / 持久 91。",
+      "rarity_reason": "六维综合 92.00，卡池第 28；传唱 95 / 影响 89 / 奖项 89 / 销量 94 / 榜单 94 / 持久 91。",
       "influence_score": 92.0,
       "pack": "cn"
     },
@@ -1046,9 +1011,9 @@
         "longevity": 90
       },
       "dimension_score": 91.83,
-      "rank": 30,
+      "rank": 29,
       "rarity": "SR",
-      "rarity_reason": "六维综合 91.83，卡池第 30；传唱 93 / 影响 90 / 奖项 93 / 销量 93 / 榜单 92 / 持久 90。",
+      "rarity_reason": "六维综合 91.83，卡池第 29；传唱 93 / 影响 90 / 奖项 93 / 销量 93 / 榜单 92 / 持久 90。",
       "influence_score": 91.83,
       "pack": "cn"
     },
@@ -1081,9 +1046,9 @@
         "longevity": 90
       },
       "dimension_score": 91.83,
-      "rank": 31,
+      "rank": 30,
       "rarity": "SR",
-      "rarity_reason": "六维综合 91.83，卡池第 31；传唱 94 / 影响 91 / 奖项 91 / 销量 92 / 榜单 93 / 持久 90。",
+      "rarity_reason": "六维综合 91.83，卡池第 30；传唱 94 / 影响 91 / 奖项 91 / 销量 92 / 榜单 93 / 持久 90。",
       "influence_score": 91.83,
       "pack": "cn"
     },
@@ -1116,9 +1081,9 @@
         "longevity": 92
       },
       "dimension_score": 91.83,
-      "rank": 32,
+      "rank": 31,
       "rarity": "SR",
-      "rarity_reason": "六维综合 91.83，卡池第 32；传唱 92 / 影响 90 / 奖项 92 / 销量 91 / 榜单 94 / 持久 92。",
+      "rarity_reason": "六维综合 91.83，卡池第 31；传唱 92 / 影响 90 / 奖项 92 / 销量 91 / 榜单 94 / 持久 92。",
       "influence_score": 91.83,
       "pack": "west"
     },
@@ -1151,9 +1116,9 @@
         "longevity": 91
       },
       "dimension_score": 91.83,
-      "rank": 33,
+      "rank": 32,
       "rarity": "SR",
-      "rarity_reason": "六维综合 91.83，卡池第 33；传唱 92 / 影响 90 / 奖项 92 / 销量 94 / 榜单 92 / 持久 91。",
+      "rarity_reason": "六维综合 91.83，卡池第 32；传唱 92 / 影响 90 / 奖项 92 / 销量 94 / 榜单 92 / 持久 91。",
       "influence_score": 91.83,
       "pack": "cn"
     },
@@ -1186,9 +1151,9 @@
         "longevity": 93
       },
       "dimension_score": 91.67,
-      "rank": 34,
+      "rank": 33,
       "rarity": "SR",
-      "rarity_reason": "六维综合 91.67，卡池第 34；传唱 92 / 影响 92 / 奖项 90 / 销量 90 / 榜单 93 / 持久 93。",
+      "rarity_reason": "六维综合 91.67，卡池第 33；传唱 92 / 影响 92 / 奖项 90 / 销量 90 / 榜单 93 / 持久 93。",
       "influence_score": 91.67,
       "pack": "cn"
     },
@@ -1221,9 +1186,9 @@
         "longevity": 92
       },
       "dimension_score": 91.67,
-      "rank": 35,
+      "rank": 34,
       "rarity": "SR",
-      "rarity_reason": "六维综合 91.67，卡池第 35；传唱 94 / 影响 91 / 奖项 91 / 销量 90 / 榜单 92 / 持久 92。",
+      "rarity_reason": "六维综合 91.67，卡池第 34；传唱 94 / 影响 91 / 奖项 91 / 销量 90 / 榜单 92 / 持久 92。",
       "influence_score": 91.67,
       "pack": "west"
     },
@@ -1256,9 +1221,9 @@
         "longevity": 95
       },
       "dimension_score": 91.67,
-      "rank": 36,
+      "rank": 35,
       "rarity": "SR",
-      "rarity_reason": "六维综合 91.67，卡池第 36；传唱 91 / 影响 90 / 奖项 89 / 销量 92 / 榜单 93 / 持久 95。",
+      "rarity_reason": "六维综合 91.67，卡池第 35；传唱 91 / 影响 90 / 奖项 89 / 销量 92 / 榜单 93 / 持久 95。",
       "influence_score": 91.67,
       "pack": "cn"
     },
@@ -1291,9 +1256,9 @@
         "longevity": 95
       },
       "dimension_score": 91.67,
-      "rank": 37,
+      "rank": 36,
       "rarity": "SR",
-      "rarity_reason": "六维综合 91.67，卡池第 37；传唱 91 / 影响 93 / 奖项 91 / 销量 89 / 榜单 91 / 持久 95。",
+      "rarity_reason": "六维综合 91.67，卡池第 36；传唱 91 / 影响 93 / 奖项 91 / 销量 89 / 榜单 91 / 持久 95。",
       "influence_score": 91.67,
       "pack": "cn"
     },
@@ -1326,9 +1291,9 @@
         "longevity": 90
       },
       "dimension_score": 91.5,
-      "rank": 38,
+      "rank": 37,
       "rarity": "SR",
-      "rarity_reason": "六维综合 91.50，卡池第 38；传唱 95 / 影响 90 / 奖项 90 / 销量 92 / 榜单 92 / 持久 90。",
+      "rarity_reason": "六维综合 91.50，卡池第 37；传唱 95 / 影响 90 / 奖项 90 / 销量 92 / 榜单 92 / 持久 90。",
       "influence_score": 91.5,
       "pack": "cn"
     },
@@ -1361,9 +1326,9 @@
         "longevity": 91
       },
       "dimension_score": 91.5,
-      "rank": 39,
+      "rank": 38,
       "rarity": "SR",
-      "rarity_reason": "六维综合 91.50，卡池第 39；传唱 92 / 影响 93 / 奖项 91 / 销量 90 / 榜单 92 / 持久 91。",
+      "rarity_reason": "六维综合 91.50，卡池第 38；传唱 92 / 影响 93 / 奖项 91 / 销量 90 / 榜单 92 / 持久 91。",
       "influence_score": 91.5,
       "pack": "cn"
     },
@@ -1396,9 +1361,9 @@
         "longevity": 88
       },
       "dimension_score": 91.33,
-      "rank": 40,
+      "rank": 39,
       "rarity": "SR",
-      "rarity_reason": "六维综合 91.33，卡池第 40；传唱 95 / 影响 90 / 奖项 90 / 销量 90 / 榜单 95 / 持久 88。",
+      "rarity_reason": "六维综合 91.33，卡池第 39；传唱 95 / 影响 90 / 奖项 90 / 销量 90 / 榜单 95 / 持久 88。",
       "influence_score": 91.33,
       "pack": "west"
     },
@@ -1431,9 +1396,9 @@
         "longevity": 94
       },
       "dimension_score": 91.33,
-      "rank": 41,
+      "rank": 40,
       "rarity": "SR",
-      "rarity_reason": "六维综合 91.33，卡池第 41；传唱 93 / 影响 92 / 奖项 88 / 销量 92 / 榜单 89 / 持久 94。",
+      "rarity_reason": "六维综合 91.33，卡池第 40；传唱 93 / 影响 92 / 奖项 88 / 销量 92 / 榜单 89 / 持久 94。",
       "influence_score": 91.33,
       "pack": "cn"
     },
@@ -1466,9 +1431,9 @@
         "longevity": 90
       },
       "dimension_score": 91.33,
-      "rank": 42,
+      "rank": 41,
       "rarity": "SR",
-      "rarity_reason": "六维综合 91.33，卡池第 42；传唱 93 / 影响 92 / 奖项 90 / 销量 91 / 榜单 92 / 持久 90。",
+      "rarity_reason": "六维综合 91.33，卡池第 41；传唱 93 / 影响 92 / 奖项 90 / 销量 91 / 榜单 92 / 持久 90。",
       "influence_score": 91.33,
       "pack": "cn"
     },
@@ -1501,9 +1466,9 @@
         "longevity": 90
       },
       "dimension_score": 91.17,
-      "rank": 43,
+      "rank": 42,
       "rarity": "SR",
-      "rarity_reason": "六维综合 91.17，卡池第 43；传唱 94 / 影响 91 / 奖项 90 / 销量 91 / 榜单 91 / 持久 90。",
+      "rarity_reason": "六维综合 91.17，卡池第 42；传唱 94 / 影响 91 / 奖项 90 / 销量 91 / 榜单 91 / 持久 90。",
       "influence_score": 91.17,
       "pack": "cn"
     },
@@ -1536,9 +1501,9 @@
         "longevity": 91
       },
       "dimension_score": 91.17,
-      "rank": 44,
+      "rank": 43,
       "rarity": "R",
-      "rarity_reason": "六维综合 91.17，卡池第 44；传唱 94 / 影响 93 / 奖项 91 / 销量 90 / 榜单 88 / 持久 91。",
+      "rarity_reason": "六维综合 91.17，卡池第 43；传唱 94 / 影响 93 / 奖项 91 / 销量 90 / 榜单 88 / 持久 91。",
       "influence_score": 91.17,
       "pack": "cn"
     },
@@ -1571,9 +1536,9 @@
         "longevity": 94
       },
       "dimension_score": 91.0,
-      "rank": 45,
+      "rank": 44,
       "rarity": "R",
-      "rarity_reason": "六维综合 91.00，卡池第 45；传唱 92 / 影响 93 / 奖项 89 / 销量 89 / 榜单 89 / 持久 94。",
+      "rarity_reason": "六维综合 91.00，卡池第 44；传唱 92 / 影响 93 / 奖项 89 / 销量 89 / 榜单 89 / 持久 94。",
       "influence_score": 91.0,
       "pack": "cn"
     },
@@ -1606,9 +1571,9 @@
         "longevity": 92
       },
       "dimension_score": 91.0,
-      "rank": 46,
+      "rank": 45,
       "rarity": "R",
-      "rarity_reason": "六维综合 91.00，卡池第 46；传唱 93 / 影响 91 / 奖项 90 / 销量 89 / 榜单 91 / 持久 92。",
+      "rarity_reason": "六维综合 91.00，卡池第 45；传唱 93 / 影响 91 / 奖项 90 / 销量 89 / 榜单 91 / 持久 92。",
       "influence_score": 91.0,
       "pack": "cn"
     },
@@ -1641,9 +1606,9 @@
         "longevity": 90
       },
       "dimension_score": 91.0,
-      "rank": 47,
+      "rank": 46,
       "rarity": "R",
-      "rarity_reason": "六维综合 91.00，卡池第 47；传唱 94 / 影响 89 / 奖项 89 / 销量 92 / 榜单 92 / 持久 90。",
+      "rarity_reason": "六维综合 91.00，卡池第 46；传唱 94 / 影响 89 / 奖项 89 / 销量 92 / 榜单 92 / 持久 90。",
       "influence_score": 91.0,
       "pack": "cn"
     },
@@ -1676,9 +1641,9 @@
         "longevity": 92
       },
       "dimension_score": 91.0,
-      "rank": 48,
+      "rank": 47,
       "rarity": "R",
-      "rarity_reason": "六维综合 91.00，卡池第 48；传唱 91 / 影响 92 / 奖项 89 / 销量 92 / 榜单 90 / 持久 92。",
+      "rarity_reason": "六维综合 91.00，卡池第 47；传唱 91 / 影响 92 / 奖项 89 / 销量 92 / 榜单 90 / 持久 92。",
       "influence_score": 91.0,
       "pack": "cn"
     },
@@ -1711,9 +1676,9 @@
         "longevity": 93
       },
       "dimension_score": 91.0,
-      "rank": 49,
+      "rank": 48,
       "rarity": "R",
-      "rarity_reason": "六维综合 91.00，卡池第 49；传唱 93 / 影响 92 / 奖项 89 / 销量 90 / 榜单 89 / 持久 93。",
+      "rarity_reason": "六维综合 91.00，卡池第 48；传唱 93 / 影响 92 / 奖项 89 / 销量 90 / 榜单 89 / 持久 93。",
       "influence_score": 91.0,
       "pack": "cn"
     },
@@ -1746,9 +1711,9 @@
         "longevity": 92
       },
       "dimension_score": 90.83,
-      "rank": 50,
+      "rank": 49,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.83，卡池第 50；传唱 93 / 影响 90 / 奖项 88 / 销量 91 / 榜单 91 / 持久 92。",
+      "rarity_reason": "六维综合 90.83，卡池第 49；传唱 93 / 影响 90 / 奖项 88 / 销量 91 / 榜单 91 / 持久 92。",
       "influence_score": 90.83,
       "pack": "cn"
     },
@@ -1781,9 +1746,9 @@
         "longevity": 91
       },
       "dimension_score": 90.83,
-      "rank": 51,
+      "rank": 50,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.83，卡池第 51；传唱 93 / 影响 93 / 奖项 89 / 销量 90 / 榜单 89 / 持久 91。",
+      "rarity_reason": "六维综合 90.83，卡池第 50；传唱 93 / 影响 93 / 奖项 89 / 销量 90 / 榜单 89 / 持久 91。",
       "influence_score": 90.83,
       "pack": "cn"
     },
@@ -1816,9 +1781,9 @@
         "longevity": 91
       },
       "dimension_score": 90.83,
-      "rank": 52,
+      "rank": 51,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.83，卡池第 52；传唱 94 / 影响 89 / 奖项 89 / 销量 90 / 榜单 92 / 持久 91。",
+      "rarity_reason": "六维综合 90.83，卡池第 51；传唱 94 / 影响 89 / 奖项 89 / 销量 90 / 榜单 92 / 持久 91。",
       "influence_score": 90.83,
       "pack": "cn"
     },
@@ -1851,9 +1816,9 @@
         "longevity": 94
       },
       "dimension_score": 90.83,
-      "rank": 53,
+      "rank": 52,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.83，卡池第 53；传唱 91 / 影响 93 / 奖项 90 / 销量 88 / 榜单 89 / 持久 94。",
+      "rarity_reason": "六维综合 90.83，卡池第 52；传唱 91 / 影响 93 / 奖项 90 / 销量 88 / 榜单 89 / 持久 94。",
       "influence_score": 90.83,
       "pack": "cn"
     },
@@ -1886,9 +1851,9 @@
         "longevity": 90
       },
       "dimension_score": 90.83,
-      "rank": 54,
+      "rank": 53,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.83，卡池第 54；传唱 91 / 影响 91 / 奖项 91 / 销量 89 / 榜单 93 / 持久 90。",
+      "rarity_reason": "六维综合 90.83，卡池第 53；传唱 91 / 影响 91 / 奖项 91 / 销量 89 / 榜单 93 / 持久 90。",
       "influence_score": 90.83,
       "pack": "west"
     },
@@ -1921,9 +1886,9 @@
         "longevity": 90
       },
       "dimension_score": 90.67,
-      "rank": 55,
+      "rank": 54,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.67，卡池第 55；传唱 93 / 影响 89 / 奖项 89 / 销量 92 / 榜单 91 / 持久 90。",
+      "rarity_reason": "六维综合 90.67，卡池第 54；传唱 93 / 影响 89 / 奖项 89 / 销量 92 / 榜单 91 / 持久 90。",
       "influence_score": 90.67,
       "pack": "cn"
     },
@@ -1956,9 +1921,9 @@
         "longevity": 91
       },
       "dimension_score": 90.5,
-      "rank": 56,
+      "rank": 55,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.50，卡池第 56；传唱 90 / 影响 90 / 奖项 89 / 销量 90 / 榜单 93 / 持久 91。",
+      "rarity_reason": "六维综合 90.50，卡池第 55；传唱 90 / 影响 90 / 奖项 89 / 销量 90 / 榜单 93 / 持久 91。",
       "influence_score": 90.5,
       "pack": "cn"
     },
@@ -1991,9 +1956,9 @@
         "longevity": 90
       },
       "dimension_score": 90.5,
-      "rank": 57,
+      "rank": 56,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.50，卡池第 57；传唱 91 / 影响 93 / 奖项 88 / 销量 89 / 榜单 92 / 持久 90。",
+      "rarity_reason": "六维综合 90.50，卡池第 56；传唱 91 / 影响 93 / 奖项 88 / 销量 89 / 榜单 92 / 持久 90。",
       "influence_score": 90.5,
       "pack": "cn"
     },
@@ -2026,9 +1991,9 @@
         "longevity": 93
       },
       "dimension_score": 90.33,
-      "rank": 58,
+      "rank": 57,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.33，卡池第 58；传唱 90 / 影响 90 / 奖项 89 / 销量 89 / 榜单 91 / 持久 93。",
+      "rarity_reason": "六维综合 90.33，卡池第 57；传唱 90 / 影响 90 / 奖项 89 / 销量 89 / 榜单 91 / 持久 93。",
       "influence_score": 90.33,
       "pack": "cn"
     },
@@ -2061,9 +2026,9 @@
         "longevity": 90
       },
       "dimension_score": 90.33,
-      "rank": 59,
+      "rank": 58,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.33，卡池第 59；传唱 92 / 影响 91 / 奖项 90 / 销量 90 / 榜单 89 / 持久 90。",
+      "rarity_reason": "六维综合 90.33，卡池第 58；传唱 92 / 影响 91 / 奖项 90 / 销量 90 / 榜单 89 / 持久 90。",
       "influence_score": 90.33,
       "pack": "west"
     },
@@ -2096,9 +2061,9 @@
         "longevity": 89
       },
       "dimension_score": 90.17,
-      "rank": 60,
+      "rank": 59,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.17，卡池第 60；传唱 91 / 影响 88 / 奖项 88 / 销量 93 / 榜单 92 / 持久 89。",
+      "rarity_reason": "六维综合 90.17，卡池第 59；传唱 91 / 影响 88 / 奖项 88 / 销量 93 / 榜单 92 / 持久 89。",
       "influence_score": 90.17,
       "pack": "cn"
     },
@@ -2131,9 +2096,9 @@
         "longevity": 92
       },
       "dimension_score": 90.17,
-      "rank": 61,
+      "rank": 60,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.17，卡池第 61；传唱 89 / 影响 92 / 奖项 87 / 销量 90 / 榜单 91 / 持久 92。",
+      "rarity_reason": "六维综合 90.17，卡池第 60；传唱 89 / 影响 92 / 奖项 87 / 销量 90 / 榜单 91 / 持久 92。",
       "influence_score": 90.17,
       "pack": "cn"
     },
@@ -2166,9 +2131,9 @@
         "longevity": 87
       },
       "dimension_score": 90.0,
-      "rank": 62,
+      "rank": 61,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.00，卡池第 62；传唱 91 / 影响 89 / 奖项 90 / 销量 92 / 榜单 91 / 持久 87。",
+      "rarity_reason": "六维综合 90.00，卡池第 61；传唱 91 / 影响 89 / 奖项 90 / 销量 92 / 榜单 91 / 持久 87。",
       "influence_score": 90.0,
       "pack": "west"
     },
@@ -2201,9 +2166,9 @@
         "longevity": 87
       },
       "dimension_score": 90.0,
-      "rank": 63,
+      "rank": 62,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.00，卡池第 63；传唱 91 / 影响 91 / 奖项 90 / 销量 90 / 榜单 91 / 持久 87。",
+      "rarity_reason": "六维综合 90.00，卡池第 62；传唱 91 / 影响 91 / 奖项 90 / 销量 90 / 榜单 91 / 持久 87。",
       "influence_score": 90.0,
       "pack": "west"
     },
@@ -2236,9 +2201,9 @@
         "longevity": 93
       },
       "dimension_score": 90.0,
-      "rank": 64,
+      "rank": 63,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.00，卡池第 64；传唱 89 / 影响 90 / 奖项 89 / 销量 90 / 榜单 89 / 持久 93。",
+      "rarity_reason": "六维综合 90.00，卡池第 63；传唱 89 / 影响 90 / 奖项 89 / 销量 90 / 榜单 89 / 持久 93。",
       "influence_score": 90.0,
       "pack": "cn"
     },
@@ -2271,9 +2236,9 @@
         "longevity": 86
       },
       "dimension_score": 90.0,
-      "rank": 65,
+      "rank": 64,
       "rarity": "R",
-      "rarity_reason": "六维综合 90.00，卡池第 65；传唱 93 / 影响 89 / 奖项 89 / 销量 91 / 榜单 92 / 持久 86。",
+      "rarity_reason": "六维综合 90.00，卡池第 64；传唱 93 / 影响 89 / 奖项 89 / 销量 91 / 榜单 92 / 持久 86。",
       "influence_score": 90.0,
       "pack": "cn"
     },
@@ -2306,9 +2271,9 @@
         "longevity": 88
       },
       "dimension_score": 89.83,
-      "rank": 66,
+      "rank": 65,
       "rarity": "R",
-      "rarity_reason": "六维综合 89.83，卡池第 66；传唱 94 / 影响 87 / 奖项 87 / 销量 90 / 榜单 93 / 持久 88。",
+      "rarity_reason": "六维综合 89.83，卡池第 65；传唱 94 / 影响 87 / 奖项 87 / 销量 90 / 榜单 93 / 持久 88。",
       "influence_score": 89.83,
       "pack": "west"
     },
@@ -2341,9 +2306,9 @@
         "longevity": 88
       },
       "dimension_score": 89.83,
-      "rank": 67,
+      "rank": 66,
       "rarity": "R",
-      "rarity_reason": "六维综合 89.83，卡池第 67；传唱 91 / 影响 88 / 奖项 91 / 销量 91 / 榜单 90 / 持久 88。",
+      "rarity_reason": "六维综合 89.83，卡池第 66；传唱 91 / 影响 88 / 奖项 91 / 销量 91 / 榜单 90 / 持久 88。",
       "influence_score": 89.83,
       "pack": "cn"
     },
@@ -2376,9 +2341,9 @@
         "longevity": 93
       },
       "dimension_score": 89.83,
-      "rank": 68,
+      "rank": 67,
       "rarity": "R",
-      "rarity_reason": "六维综合 89.83，卡池第 68；传唱 90 / 影响 90 / 奖项 88 / 销量 89 / 榜单 89 / 持久 93。",
+      "rarity_reason": "六维综合 89.83，卡池第 67；传唱 90 / 影响 90 / 奖项 88 / 销量 89 / 榜单 89 / 持久 93。",
       "influence_score": 89.83,
       "pack": "cn"
     },
@@ -2411,9 +2376,9 @@
         "longevity": 88
       },
       "dimension_score": 89.83,
-      "rank": 69,
+      "rank": 68,
       "rarity": "R",
-      "rarity_reason": "六维综合 89.83，卡池第 69；传唱 92 / 影响 87 / 奖项 91 / 销量 91 / 榜单 90 / 持久 88。",
+      "rarity_reason": "六维综合 89.83，卡池第 68；传唱 92 / 影响 87 / 奖项 91 / 销量 91 / 榜单 90 / 持久 88。",
       "influence_score": 89.83,
       "pack": "cn"
     },
@@ -2446,9 +2411,9 @@
         "longevity": 91
       },
       "dimension_score": 89.83,
-      "rank": 70,
+      "rank": 69,
       "rarity": "R",
-      "rarity_reason": "六维综合 89.83，卡池第 70；传唱 93 / 影响 89 / 奖项 90 / 销量 87 / 榜单 89 / 持久 91。",
+      "rarity_reason": "六维综合 89.83，卡池第 69；传唱 93 / 影响 89 / 奖项 90 / 销量 87 / 榜单 89 / 持久 91。",
       "influence_score": 89.83,
       "pack": "cn"
     },
@@ -2481,9 +2446,9 @@
         "longevity": 89
       },
       "dimension_score": 89.83,
-      "rank": 71,
+      "rank": 70,
       "rarity": "R",
-      "rarity_reason": "六维综合 89.83，卡池第 71；传唱 92 / 影响 92 / 奖项 86 / 销量 90 / 榜单 90 / 持久 89。",
+      "rarity_reason": "六维综合 89.83，卡池第 70；传唱 92 / 影响 92 / 奖项 86 / 销量 90 / 榜单 90 / 持久 89。",
       "influence_score": 89.83,
       "pack": "cn"
     },
@@ -2516,9 +2481,9 @@
         "longevity": 90
       },
       "dimension_score": 89.67,
-      "rank": 72,
+      "rank": 71,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.67，卡池第 72；传唱 91 / 影响 89 / 奖项 88 / 销量 90 / 榜单 90 / 持久 90。",
+      "rarity_reason": "六维综合 89.67，卡池第 71；传唱 91 / 影响 89 / 奖项 88 / 销量 90 / 榜单 90 / 持久 90。",
       "influence_score": 89.67,
       "pack": "cn"
     },
@@ -2551,9 +2516,9 @@
         "longevity": 93
       },
       "dimension_score": 89.67,
-      "rank": 73,
+      "rank": 72,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.67，卡池第 73；传唱 90 / 影响 91 / 奖项 87 / 销量 88 / 榜单 89 / 持久 93。",
+      "rarity_reason": "六维综合 89.67，卡池第 72；传唱 90 / 影响 91 / 奖项 87 / 销量 88 / 榜单 89 / 持久 93。",
       "influence_score": 89.67,
       "pack": "cn"
     },
@@ -2586,9 +2551,9 @@
         "longevity": 92
       },
       "dimension_score": 89.5,
-      "rank": 74,
+      "rank": 73,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.50，卡池第 74；传唱 93 / 影响 89 / 奖项 88 / 销量 87 / 榜单 88 / 持久 92。",
+      "rarity_reason": "六维综合 89.50，卡池第 73；传唱 93 / 影响 89 / 奖项 88 / 销量 87 / 榜单 88 / 持久 92。",
       "influence_score": 89.5,
       "pack": "cn"
     },
@@ -2621,9 +2586,9 @@
         "longevity": 88
       },
       "dimension_score": 89.33,
-      "rank": 75,
+      "rank": 74,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.33，卡池第 75；传唱 94 / 影响 88 / 奖项 87 / 销量 89 / 榜单 90 / 持久 88。",
+      "rarity_reason": "六维综合 89.33，卡池第 74；传唱 94 / 影响 88 / 奖项 87 / 销量 89 / 榜单 90 / 持久 88。",
       "influence_score": 89.33,
       "pack": "west"
     },
@@ -2656,9 +2621,9 @@
         "longevity": 89
       },
       "dimension_score": 89.33,
-      "rank": 76,
+      "rank": 75,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.33，卡池第 76；传唱 90 / 影响 87 / 奖项 91 / 销量 90 / 榜单 89 / 持久 89。",
+      "rarity_reason": "六维综合 89.33，卡池第 75；传唱 90 / 影响 87 / 奖项 91 / 销量 90 / 榜单 89 / 持久 89。",
       "influence_score": 89.33,
       "pack": "cn"
     },
@@ -2691,9 +2656,9 @@
         "longevity": 87
       },
       "dimension_score": 89.33,
-      "rank": 77,
+      "rank": 76,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.33，卡池第 77；传唱 91 / 影响 86 / 奖项 90 / 销量 92 / 榜单 90 / 持久 87。",
+      "rarity_reason": "六维综合 89.33，卡池第 76；传唱 91 / 影响 86 / 奖项 90 / 销量 92 / 榜单 90 / 持久 87。",
       "influence_score": 89.33,
       "pack": "west"
     },
@@ -2726,9 +2691,9 @@
         "longevity": 89
       },
       "dimension_score": 89.33,
-      "rank": 78,
+      "rank": 77,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.33，卡池第 78；传唱 89 / 影响 88 / 奖项 88 / 销量 91 / 榜单 91 / 持久 89。",
+      "rarity_reason": "六维综合 89.33，卡池第 77；传唱 89 / 影响 88 / 奖项 88 / 销量 91 / 榜单 91 / 持久 89。",
       "influence_score": 89.33,
       "pack": "cn"
     },
@@ -2761,9 +2726,9 @@
         "longevity": 93
       },
       "dimension_score": 89.33,
-      "rank": 79,
+      "rank": 78,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.33，卡池第 79；传唱 90 / 影响 89 / 奖项 88 / 销量 89 / 榜单 87 / 持久 93。",
+      "rarity_reason": "六维综合 89.33，卡池第 78；传唱 90 / 影响 89 / 奖项 88 / 销量 89 / 榜单 87 / 持久 93。",
       "influence_score": 89.33,
       "pack": "cn"
     },
@@ -2796,9 +2761,9 @@
         "longevity": 90
       },
       "dimension_score": 89.33,
-      "rank": 80,
+      "rank": 79,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.33，卡池第 80；传唱 93 / 影响 87 / 奖项 90 / 销量 88 / 榜单 88 / 持久 90。",
+      "rarity_reason": "六维综合 89.33，卡池第 79；传唱 93 / 影响 87 / 奖项 90 / 销量 88 / 榜单 88 / 持久 90。",
       "influence_score": 89.33,
       "pack": "cn"
     },
@@ -2831,9 +2796,9 @@
         "longevity": 88
       },
       "dimension_score": 89.33,
-      "rank": 81,
+      "rank": 80,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.33，卡池第 81；传唱 93 / 影响 88 / 奖项 87 / 销量 92 / 榜单 88 / 持久 88。",
+      "rarity_reason": "六维综合 89.33，卡池第 80；传唱 93 / 影响 88 / 奖项 87 / 销量 92 / 榜单 88 / 持久 88。",
       "influence_score": 89.33,
       "pack": "cn"
     },
@@ -2866,9 +2831,9 @@
         "longevity": 88
       },
       "dimension_score": 89.17,
-      "rank": 82,
+      "rank": 81,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.17，卡池第 82；传唱 90 / 影响 90 / 奖项 88 / 销量 88 / 榜单 91 / 持久 88。",
+      "rarity_reason": "六维综合 89.17，卡池第 81；传唱 90 / 影响 90 / 奖项 88 / 销量 88 / 榜单 91 / 持久 88。",
       "influence_score": 89.17,
       "pack": "cn"
     },
@@ -2901,9 +2866,9 @@
         "longevity": 89
       },
       "dimension_score": 89.17,
-      "rank": 83,
+      "rank": 82,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.17，卡池第 83；传唱 89 / 影响 91 / 奖项 88 / 销量 91 / 榜单 87 / 持久 89。",
+      "rarity_reason": "六维综合 89.17，卡池第 82；传唱 89 / 影响 91 / 奖项 88 / 销量 91 / 榜单 87 / 持久 89。",
       "influence_score": 89.17,
       "pack": "cn"
     },
@@ -2936,9 +2901,9 @@
         "longevity": 89
       },
       "dimension_score": 89.17,
-      "rank": 84,
+      "rank": 83,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.17，卡池第 84；传唱 92 / 影响 87 / 奖项 86 / 销量 89 / 榜单 92 / 持久 89。",
+      "rarity_reason": "六维综合 89.17，卡池第 83；传唱 92 / 影响 87 / 奖项 86 / 销量 89 / 榜单 92 / 持久 89。",
       "influence_score": 89.17,
       "pack": "cn"
     },
@@ -2971,9 +2936,9 @@
         "longevity": 89
       },
       "dimension_score": 89.17,
-      "rank": 85,
+      "rank": 84,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.17，卡池第 85；传唱 89 / 影响 89 / 奖项 87 / 销量 90 / 榜单 91 / 持久 89。",
+      "rarity_reason": "六维综合 89.17，卡池第 84；传唱 89 / 影响 89 / 奖项 87 / 销量 90 / 榜单 91 / 持久 89。",
       "influence_score": 89.17,
       "pack": "cn"
     },
@@ -3006,9 +2971,9 @@
         "longevity": 90
       },
       "dimension_score": 89.0,
-      "rank": 86,
+      "rank": 85,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.00，卡池第 86；传唱 88 / 影响 87 / 奖项 88 / 销量 88 / 榜单 93 / 持久 90。",
+      "rarity_reason": "六维综合 89.00，卡池第 85；传唱 88 / 影响 87 / 奖项 88 / 销量 88 / 榜单 93 / 持久 90。",
       "influence_score": 89.0,
       "pack": "west"
     },
@@ -3041,9 +3006,9 @@
         "longevity": 93
       },
       "dimension_score": 89.0,
-      "rank": 87,
+      "rank": 86,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.00，卡池第 87；传唱 90 / 影响 89 / 奖项 87 / 销量 87 / 榜单 88 / 持久 93。",
+      "rarity_reason": "六维综合 89.00，卡池第 86；传唱 90 / 影响 89 / 奖项 87 / 销量 87 / 榜单 88 / 持久 93。",
       "influence_score": 89.0,
       "pack": "cn"
     },
@@ -3076,9 +3041,9 @@
         "longevity": 89
       },
       "dimension_score": 89.0,
-      "rank": 88,
+      "rank": 87,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.00，卡池第 88；传唱 90 / 影响 89 / 奖项 87 / 销量 91 / 榜单 88 / 持久 89。",
+      "rarity_reason": "六维综合 89.00，卡池第 87；传唱 90 / 影响 89 / 奖项 87 / 销量 91 / 榜单 88 / 持久 89。",
       "influence_score": 89.0,
       "pack": "cn"
     },
@@ -3111,9 +3076,9 @@
         "longevity": 86
       },
       "dimension_score": 89.0,
-      "rank": 89,
+      "rank": 88,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.00，卡池第 89；传唱 90 / 影响 89 / 奖项 87 / 销量 92 / 榜单 90 / 持久 86。",
+      "rarity_reason": "六维综合 89.00，卡池第 88；传唱 90 / 影响 89 / 奖项 87 / 销量 92 / 榜单 90 / 持久 86。",
       "influence_score": 89.0,
       "pack": "west"
     },
@@ -3146,9 +3111,9 @@
         "longevity": 91
       },
       "dimension_score": 89.0,
-      "rank": 90,
+      "rank": 89,
       "rarity": "N",
-      "rarity_reason": "六维综合 89.00，卡池第 90；传唱 89 / 影响 88 / 奖项 89 / 销量 87 / 榜单 90 / 持久 91。",
+      "rarity_reason": "六维综合 89.00，卡池第 89；传唱 89 / 影响 88 / 奖项 89 / 销量 87 / 榜单 90 / 持久 91。",
       "influence_score": 89.0,
       "pack": "west"
     },
@@ -3181,9 +3146,9 @@
         "longevity": 87
       },
       "dimension_score": 88.83,
-      "rank": 91,
+      "rank": 90,
       "rarity": "N",
-      "rarity_reason": "六维综合 88.83，卡池第 91；传唱 91 / 影响 86 / 奖项 90 / 销量 88 / 榜单 91 / 持久 87。",
+      "rarity_reason": "六维综合 88.83，卡池第 90；传唱 91 / 影响 86 / 奖项 90 / 销量 88 / 榜单 91 / 持久 87。",
       "influence_score": 88.83,
       "pack": "cn"
     },
@@ -3216,9 +3181,9 @@
         "longevity": 91
       },
       "dimension_score": 88.83,
-      "rank": 92,
+      "rank": 91,
       "rarity": "N",
-      "rarity_reason": "六维综合 88.83，卡池第 92；传唱 90 / 影响 88 / 奖项 89 / 销量 86 / 榜单 89 / 持久 91。",
+      "rarity_reason": "六维综合 88.83，卡池第 91；传唱 90 / 影响 88 / 奖项 89 / 销量 86 / 榜单 89 / 持久 91。",
       "influence_score": 88.83,
       "pack": "west"
     },
@@ -3251,9 +3216,9 @@
         "longevity": 87
       },
       "dimension_score": 88.5,
-      "rank": 93,
+      "rank": 92,
       "rarity": "N",
-      "rarity_reason": "六维综合 88.50，卡池第 93；传唱 90 / 影响 88 / 奖项 88 / 销量 89 / 榜单 89 / 持久 87。",
+      "rarity_reason": "六维综合 88.50，卡池第 92；传唱 90 / 影响 88 / 奖项 88 / 销量 89 / 榜单 89 / 持久 87。",
       "influence_score": 88.5,
       "pack": "cn"
     },
@@ -3286,9 +3251,9 @@
         "longevity": 88
       },
       "dimension_score": 88.5,
-      "rank": 94,
+      "rank": 93,
       "rarity": "N",
-      "rarity_reason": "六维综合 88.50，卡池第 94；传唱 88 / 影响 91 / 奖项 89 / 销量 86 / 榜单 89 / 持久 88。",
+      "rarity_reason": "六维综合 88.50，卡池第 93；传唱 88 / 影响 91 / 奖项 89 / 销量 86 / 榜单 89 / 持久 88。",
       "influence_score": 88.5,
       "pack": "west"
     },
@@ -3321,9 +3286,9 @@
         "longevity": 89
       },
       "dimension_score": 88.5,
-      "rank": 95,
+      "rank": 94,
       "rarity": "N",
-      "rarity_reason": "六维综合 88.50，卡池第 95；传唱 89 / 影响 89 / 奖项 89 / 销量 87 / 榜单 88 / 持久 89。",
+      "rarity_reason": "六维综合 88.50，卡池第 94；传唱 89 / 影响 89 / 奖项 89 / 销量 87 / 榜单 88 / 持久 89。",
       "influence_score": 88.5,
       "pack": "cn"
     },
@@ -3356,45 +3321,10 @@
         "longevity": 92
       },
       "dimension_score": 88.5,
-      "rank": 96,
+      "rank": 95,
       "rarity": "N",
-      "rarity_reason": "六维综合 88.50，卡池第 96；传唱 88 / 影响 87 / 奖项 89 / 销量 88 / 榜单 87 / 持久 92。",
+      "rarity_reason": "六维综合 88.50，卡池第 95；传唱 88 / 影响 87 / 奖项 89 / 销量 88 / 榜单 87 / 持久 92。",
       "influence_score": 88.5,
-      "pack": "cn"
-    },
-    {
-      "id": "bb-faad1347c83d",
-      "title": "乌梅子酱",
-      "artist": "李荣浩",
-      "year": 2022,
-      "genre": "华语流行",
-      "tags": [
-        "华语",
-        "流行",
-        "现代热单",
-        "六维精选",
-        "preview:itunes"
-      ],
-      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a4/58/75/a4587565-4551-7778-227b-d8d001dc7efd/5054197465970.jpg/600x600bb.jpg",
-      "coverColor": [
-        "#29162d",
-        "#d05eae"
-      ],
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/f9/5e/60f95e0a-1508-e0c6-f2a6-e61968d6dd7c/mzaf_785119938142350568.plus.aac.p.m4a",
-      "preview_source": "itunes",
-      "dimensions": {
-        "popularity": 91,
-        "influence": 86,
-        "awards": 87,
-        "sales": 91,
-        "charts": 90,
-        "longevity": 85
-      },
-      "dimension_score": 88.33,
-      "rank": 97,
-      "rarity": "N",
-      "rarity_reason": "六维综合 88.33，卡池第 97；传唱 91 / 影响 86 / 奖项 87 / 销量 91 / 榜单 90 / 持久 85。",
-      "influence_score": 88.33,
       "pack": "cn"
     },
     {
@@ -3426,9 +3356,9 @@
         "longevity": 90
       },
       "dimension_score": 88.33,
-      "rank": 98,
+      "rank": 96,
       "rarity": "N",
-      "rarity_reason": "六维综合 88.33，卡池第 98；传唱 89 / 影响 88 / 奖项 89 / 销量 88 / 榜单 86 / 持久 90。",
+      "rarity_reason": "六维综合 88.33，卡池第 96；传唱 89 / 影响 88 / 奖项 89 / 销量 88 / 榜单 86 / 持久 90。",
       "influence_score": 88.33,
       "pack": "west"
     },
@@ -3461,9 +3391,9 @@
         "longevity": 89
       },
       "dimension_score": 88.0,
-      "rank": 99,
+      "rank": 97,
       "rarity": "N",
-      "rarity_reason": "六维综合 88.00，卡池第 99；传唱 88 / 影响 87 / 奖项 85 / 销量 88 / 榜单 91 / 持久 89。",
+      "rarity_reason": "六维综合 88.00，卡池第 97；传唱 88 / 影响 87 / 奖项 85 / 销量 88 / 榜单 91 / 持久 89。",
       "influence_score": 88.0,
       "pack": "cn"
     },
@@ -3496,9 +3426,9 @@
         "longevity": 87
       },
       "dimension_score": 87.83,
-      "rank": 100,
+      "rank": 98,
       "rarity": "N",
-      "rarity_reason": "六维综合 87.83，卡池第 100；传唱 87 / 影响 87 / 奖项 89 / 销量 87 / 榜单 90 / 持久 87。",
+      "rarity_reason": "六维综合 87.83，卡池第 98；传唱 87 / 影响 87 / 奖项 89 / 销量 87 / 榜单 90 / 持久 87。",
       "influence_score": 87.83,
       "pack": "west"
     },
@@ -3531,46 +3461,11 @@
         "longevity": 88
       },
       "dimension_score": 87.83,
-      "rank": 101,
+      "rank": 99,
       "rarity": "N",
-      "rarity_reason": "六维综合 87.83，卡池第 101；传唱 88 / 影响 90 / 奖项 86 / 销量 89 / 榜单 86 / 持久 88。",
+      "rarity_reason": "六维综合 87.83，卡池第 99；传唱 88 / 影响 90 / 奖项 86 / 销量 89 / 榜单 86 / 持久 88。",
       "influence_score": 87.83,
       "pack": "west"
-    },
-    {
-      "id": "bb-c53e8e6db5f9",
-      "title": "永不失联的爱",
-      "artist": "周兴哲",
-      "year": 2017,
-      "genre": "华语流行",
-      "tags": [
-        "华语",
-        "流行",
-        "现代热单",
-        "六维精选",
-        "preview:itunes"
-      ],
-      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/c7/d1/2b/c7d12b5b-a31d-dce2-883c-bec5c50bcb22/886446513522.jpg/600x600bb.jpg",
-      "coverColor": [
-        "#1a1a2c",
-        "#7b8ae0"
-      ],
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9e/62/dc/9e62dce3-2410-6e44-8ada-d809fa6fb395/mzaf_14813752862256252708.plus.aac.p.m4a",
-      "preview_source": "itunes",
-      "dimensions": {
-        "popularity": 88,
-        "influence": 87,
-        "awards": 86,
-        "sales": 89,
-        "charts": 91,
-        "longevity": 85
-      },
-      "dimension_score": 87.67,
-      "rank": 102,
-      "rarity": "N",
-      "rarity_reason": "六维综合 87.67，卡池第 102；传唱 88 / 影响 87 / 奖项 86 / 销量 89 / 榜单 91 / 持久 85。",
-      "influence_score": 87.67,
-      "pack": "cn"
     },
     {
       "id": "sp-geiwoyishouge",
@@ -3610,13 +3505,13 @@
     }
   ],
   "meta": {
-    "total": 103,
+    "total": 100,
     "rarity_distribution": {
       "UR": 5,
       "SSR": 15,
-      "SR": 23,
+      "SR": 22,
       "R": 28,
-      "N": 31,
+      "N": 29,
       "SP": 1
     },
     "dimensions": {
@@ -3629,6 +3524,6 @@
     },
     "scoring": "六维等权平均；按分数降序分配 UR/SSR/SR/R/N",
     "cover_source": "iTunes artworkUrl100 → 600x600bb；梦灯笼/相约九八使用平台封面",
-    "preview_source": "iTunes 100 首；网易云 1 首；酷狗 1 首；本地剪辑 SP 1 首"
+    "preview_source": "iTunes 97 首 · 网易云 1 首 · 酷狗 1 首 · 本地 SP 剪辑 1 首（共 100 首）"
   }
 }
