@@ -4883,7 +4883,7 @@ h1, h2, h3, h4, p { margin-top: 0; }
               <span class="pull-icon" aria-hidden="true">♪</span>
               <span class="pull-copy">
                 <b>单抽</b>
-                <small><span id="singlePackLabel">普通包 ×0</span></small>
+                <small><span id="singlePackLabel">普通包 ×5</span></small>
               </span>
             </button>
             <button class="pull-btn pull-btn--five" id="drawFive" type="button">
@@ -4895,9 +4895,9 @@ h1, h2, h3, h4, p { margin-top: 0; }
               <span class="pull-arrow" aria-hidden="true">→</span>
             </button>
           </div>
-          <p class="draw-hint" id="drawHint">初始 2 个五连包 · 普通包每 40 秒补给</p>
+          <p class="draw-hint" id="drawHint">初始 5 个普通包 + 2 个五连包</p>
           <div class="draw-supply" id="drawSupply" aria-label="补给包库存">
-            <span class="supply-mini"><b>普通包</b><strong data-supply-count="normal">0</strong><small data-supply-timer="normal">00:40</small></span>
+            <span class="supply-mini"><b>普通包</b><strong data-supply-count="normal">5</strong><small data-supply-timer="normal">00:40</small></span>
             <span class="supply-mini"><b>特别包</b><strong data-supply-count="special">0</strong><small data-supply-timer="special">02:00</small></span>
             <span class="supply-mini"><b>五连包</b><strong data-supply-count="five">2</strong><small>初始 ×2</small></span>
           </div>
@@ -4949,7 +4949,7 @@ h1, h2, h3, h4, p { margin-top: 0; }
         <div>
           <p class="eyebrow">Supply station</p>
           <h2>音乐补给站</h2>
-          <p>普通包每 40 秒入库，特别包每 2 分钟入库。</p>
+          <p>普通包每 40 秒到达，特别包每 2 分钟到达；点击领取后入库。</p>
         </div>
         <div class="market-clocks">
           <div class="market-clock">
@@ -5722,6 +5722,11 @@ function defaultState() {
     },
     packs: {
       five: INITIAL_FIVE_PACKS,
+      normal: 5,
+      cn: 0,
+      west: 0
+    },
+    claims: {
       normal: 0,
       cn: 0,
       west: 0
@@ -5809,6 +5814,10 @@ function normalizeSave(raw) {
   const rawPacks = raw.packs && typeof raw.packs === 'object' && !Array.isArray(raw.packs) ? raw.packs : {};
   PACK_KEYS.forEach((key) => {
     clean.packs[key] = safeInteger(rawPacks[key], clean.packs[key], 0, 999);
+  });
+  const rawClaims = raw.claims && typeof raw.claims === 'object' && !Array.isArray(raw.claims) ? raw.claims : {};
+  ['normal', 'cn', 'west'].forEach((key) => {
+    clean.claims[key] = safeInteger(rawClaims[key], 0, 0, 999);
   });
 
   const rawSupply = raw.supply && typeof raw.supply === 'object' ? raw.supply : {};
@@ -6105,7 +6114,7 @@ function renderDrawState() {
   } else if (visibleRemaining === 0) {
     hint.innerHTML = `<strong>${active.label}：</strong>表面档案已收集完成。`;
   } else if (singleCount === 0 && fiveCount === 0) {
-    hint.innerHTML = `<strong>补给中：</strong>普通包 40 秒后入库，特别包 2 分钟后入库。`;
+    hint.innerHTML = `<strong>补给中：</strong>普通包 40 秒后到达，特别包 2 分钟后到达；去市场领取。`;
   } else {
     hint.innerHTML = `<strong>${active.label}：</strong>剩余 ${visibleRemaining} 首 · 五连包 ×${fiveCount} · 单抽包 ×${singleCount}`;
   }
@@ -6232,7 +6241,10 @@ function renderCollection() {
 function ensureSupplyFresh(options = {}) {
   if (!state) return { changed: false, normal: 0, special: 0 };
   if (!state.packs || typeof state.packs !== 'object') {
-    state.packs = { five: INITIAL_FIVE_PACKS, normal: 0, cn: 0, west: 0 };
+    state.packs = { five: INITIAL_FIVE_PACKS, normal: 5, cn: 0, west: 0 };
+  }
+  if (!state.claims || typeof state.claims !== 'object') {
+    state.claims = { normal: 0, cn: 0, west: 0 };
   }
   if (!state.supply || typeof state.supply !== 'object') {
     state.supply = {
@@ -6250,7 +6262,7 @@ function ensureSupplyFresh(options = {}) {
 
   let guard = 0;
   while (now >= state.supply.nextNormalAt && guard < 60) {
-    state.packs.normal = Math.min(999, (state.packs.normal || 0) + 1);
+    state.claims.normal = Math.min(999, (state.claims.normal || 0) + 1);
     state.supply.nextNormalAt += SUPPLY_NORMAL_MS;
     normal += 1;
     guard += 1;
@@ -6260,7 +6272,7 @@ function ensureSupplyFresh(options = {}) {
   guard = 0;
   while (now >= state.supply.nextSpecialAt && guard < 20) {
     const kind = randomUnit() < .5 ? 'cn' : 'west';
-    state.packs[kind] = Math.min(999, (state.packs[kind] || 0) + 1);
+    state.claims[kind] = Math.min(999, (state.claims[kind] || 0) + 1);
     state.supply.nextSpecialAt += SUPPLY_SPECIAL_MS;
     special += 1;
     guard += 1;
@@ -6271,10 +6283,40 @@ function ensureSupplyFresh(options = {}) {
   if (generated > 0) {
     state.marketClaims += generated;
     if (options.announce) {
-      announce(`补给已入库：普通包 ${normal} 个，特别包 ${special} 个。`);
+      announce(`市场可领取：普通包 ${normal} 个，特别包 ${special} 个。`);
     }
   }
   return { changed: generated > 0, normal, special };
+}
+
+function claimSupply(kind) {
+  if (!state || uiBusy) return;
+  ensureSupplyFresh({ announce: false });
+  let gained = 0;
+  let label = '';
+  if (kind === 'normal') {
+    gained = state.claims.normal || 0;
+    if (gained <= 0) return;
+    state.packs.normal = Math.min(999, (state.packs.normal || 0) + gained);
+    state.claims.normal = 0;
+    label = `普通包 ×${gained}`;
+  } else if (kind === 'special') {
+    const cn = state.claims.cn || 0;
+    const west = state.claims.west || 0;
+    gained = cn + west;
+    if (gained <= 0) return;
+    state.packs.cn = Math.min(999, (state.packs.cn || 0) + cn);
+    state.packs.west = Math.min(999, (state.packs.west || 0) + west);
+    state.claims.cn = 0;
+    state.claims.west = 0;
+    label = `特别包 ×${gained}`;
+  } else {
+    return;
+  }
+  persist();
+  renderAll();
+  announce(`已领取 ${label}，补给包已入库。`);
+  toast(`已领取 ${label}。`, 'success', '◈');
 }
 
 function renderSupplyTimers() {
@@ -6314,11 +6356,15 @@ function renderMarket() {
   const normalCount = state.packs.normal || 0;
   const cnCount = state.packs.cn || 0;
   const westCount = state.packs.west || 0;
-  const specialCount = cnCount + westCount;
   const fiveCount = state.packs.five || 0;
+  const claimNormal = state.claims.normal || 0;
+  const claimCN = state.claims.cn || 0;
+  const claimWest = state.claims.west || 0;
+  const claimSpecial = claimCN + claimWest;
+  const claimTotal = claimNormal + claimSpecial;
 
   const status = $('#supplyStatus');
-  if (status) status.textContent = `普通 ${normalCount} · 特别 ${specialCount} · 五连 ${fiveCount}`;
+  if (status) status.textContent = claimTotal > 0 ? `可领取 ${claimTotal}` : '等待补给';
 
   container.innerHTML = `
     <article class="free-pack">
@@ -6327,24 +6373,32 @@ function renderMarket() {
         <span class="supply-count">${normalCount}</span>
       </div>
       <div class="free-pack-info">
-        <div class="free-pack-tags"><span class="free-tag">普通包</span><span class="free-tag">40s</span></div>
+        <div class="free-pack-tags"><span class="free-tag">库存 ×${normalCount}</span><span class="free-tag">待领取 ×${claimNormal}</span></div>
         <h3>普通补给包</h3>
-        <p>每 40 秒 +1，单抽消耗 1 个。</p>
+        <p>每 40 秒到达 1 个，点击领取后入库。</p>
+        <button class="claim-btn" type="button" data-claim-supply="normal" ${claimNormal > 0 ? '' : 'disabled'}>
+          <span class="claim-dot"></span>${claimNormal > 0 ? `领取 ×${claimNormal}` : '等待补给'}
+        </button>
       </div>
     </article>
     <article class="free-pack is-premium">
       <div class="free-pack-art" data-label="CN / EN" aria-hidden="true">
         <span class="pack-side">SPECIAL</span>
-        <span class="supply-count">${specialCount}</span>
+        <span class="supply-count">${cnCount + westCount}</span>
       </div>
       <div class="free-pack-info">
-        <div class="free-pack-tags"><span class="free-tag">特别包</span><span class="free-tag">2min</span><span class="free-tag">随机</span></div>
+        <div class="free-pack-tags"><span class="free-tag">待领取 ×${claimSpecial}</span><span class="free-tag">2min</span><span class="free-tag">随机</span></div>
         <h3>特别补给包</h3>
-        <p>每 2 分钟 +1，随机华语或海外。</p>
+        <p>每 2 分钟到达 1 个，随机华语或海外，点击领取后入库。</p>
         <div class="supply-stock-tags">
           <span class="supply-stock-tag">华语 ×${cnCount}</span>
           <span class="supply-stock-tag">海外 ×${westCount}</span>
+          ${claimCN ? `<span class="supply-stock-tag">待领华语 ×${claimCN}</span>` : ''}
+          ${claimWest ? `<span class="supply-stock-tag">待领海外 ×${claimWest}</span>` : ''}
         </div>
+        <button class="claim-btn" type="button" data-claim-supply="special" ${claimSpecial > 0 ? '' : 'disabled'}>
+          <span class="claim-dot"></span>${claimSpecial > 0 ? `领取 ×${claimSpecial}` : '等待补给'}
+        </button>
       </div>
     </article>
     <article class="free-pack">
@@ -7400,6 +7454,12 @@ function bindEvents() {
   $('#drawSingle')?.addEventListener('click', () => startPaidDraw('single'));
   $('#drawFive')?.addEventListener('click', () => startPaidDraw('five'));
 
+  $('#supplyPacks')?.addEventListener('click', (event) => {
+    const claimButton = event.target.closest('[data-claim-supply]');
+    if (!claimButton || claimButton.disabled) return;
+    claimSupply(claimButton.dataset.claimSupply);
+  });
+
   $('#packPicker')?.addEventListener('click', (event) => {
     const button = event.target.closest('[data-pack-choice]');
     if (!button || button.disabled) return;
@@ -7894,7 +7954,7 @@ async function initializeGame() {
     state.introSeen = true;
     persist();
     window.setTimeout(() => {
-      toast('欢迎来到音乐档案馆。初始 2 个五连包，普通包每 40 秒补给。', 'success', '♪');
+      toast('欢迎来到音乐档案馆。初始 5 个普通包 + 2 个五连包。', 'success', '♪');
     }, reduceMotion ? 100 : 700);
   }
 
