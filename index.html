@@ -589,6 +589,31 @@ h1, h2, h3, h4, p { margin-top: 0; }
   box-shadow: 0 0 8px rgba(133, 255, 211, .8);
 }
 
+.profile-bar {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 28px;
+  margin: 7px auto 0;
+  color: var(--dim);
+  font-size: 9px;
+  letter-spacing: .06em;
+}
+.profile-bar label { color: var(--muted); }
+.profile-bar select {
+  min-width: 88px;
+  padding: 4px 8px;
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 7px;
+  color: var(--cream);
+  background: rgba(12, 10, 22, .8);
+  font: inherit;
+  font-size: 9px;
+  letter-spacing: .04em;
+  outline: none;
+}
+.profile-bar select:focus { border-color: rgba(111, 247, 255, .45); }
+.profile-bar span { color: var(--dim); }
 .storage-warning {
   margin-top: 14px;
   padding: 11px 16px;
@@ -4777,7 +4802,7 @@ h1, h2, h3, h4, p { margin-top: 0; }
             </div>
             <div class="bar" aria-hidden="true"><i id="progressBar"></i></div>
           </div>
-          <button class="reset-btn" id="openResetBtn" type="button" title="重置本地档案" aria-label="重置本地档案">
+          <button class="reset-btn" id="openResetBtn" type="button" title="重置当前本机档案" aria-label="重置当前本机档案">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path>
               <path d="M3 3v5h5"></path>
@@ -4806,6 +4831,18 @@ h1, h2, h3, h4, p { margin-top: 0; }
       </nav>
       <div class="offline-chip" aria-label="离线可用">OFFLINE / LOCAL SAVE</div>
     </div>
+  </div>
+
+  <div class="page-width profile-bar">
+    <label for="profileSelect">本机档案</label>
+    <select id="profileSelect" aria-label="选择本机档案" title="只保存在这台设备的浏览器；不同设备互不影响">
+      <option value="1">档案 1</option>
+      <option value="2">档案 2</option>
+      <option value="3">档案 3</option>
+      <option value="4">档案 4</option>
+      <option value="5">档案 5</option>
+    </select>
+    <span>只保存在本机浏览器 · 切换档案互不影响</span>
   </div>
 
   <div class="page-width">
@@ -5061,11 +5098,11 @@ h1, h2, h3, h4, p { margin-top: 0; }
     <div class="reset-body">
       <div class="reset-glyph" aria-hidden="true">↺</div>
       <h2 id="resetTitle">重新整理这份档案？</h2>
-      <p>已收集歌曲、抽卡次数、成就与补给库存都会被清空。此操作无法撤销。</p>
+      <p>当前本机档案的收集、抽卡次数、成就与补给库存会被清空；其他档案不受影响。此操作无法撤销。</p>
     </div>
     <div class="reset-actions">
       <button class="btn btn-ghost" type="button" data-close>保留档案</button>
-      <button class="btn btn-danger" id="confirmResetBtn" type="button">确认重置</button>
+      <button class="btn btn-danger" id="confirmResetBtn" type="button">重置当前档案</button>
     </div>
   </div>
 </div>
@@ -5694,7 +5731,46 @@ function cardLabel(card) {
    ------------------------------------------------------------------ */
 const SAVE_KEY = 'qyfzy_music_archive_save_v1';
 const BACKUP_KEY = 'qyfzy_music_archive_backup_v1';
+const PROFILE_KEY = 'qyfzy_music_archive_profile_v1';
+const PROFILE_SLOTS = ['1', '2', '3', '4', '5'];
 const SAVE_VERSION = 3;
+let activeProfile = '1';
+
+function profileSaveKey(id = activeProfile) {
+  return `${SAVE_KEY}::${id}`;
+}
+
+function profileBackupKey(id = activeProfile) {
+  return `${BACKUP_KEY}::${id}`;
+}
+
+function loadActiveProfile() {
+  if (!storageAvailable) return '1';
+  try {
+    const saved = localStorage.getItem(PROFILE_KEY);
+    return PROFILE_SLOTS.includes(saved) ? saved : '1';
+  } catch (error) {
+    return '1';
+  }
+}
+
+function migrateLegacySave() {
+  if (!storageAvailable) return;
+  try {
+    const legacy = localStorage.getItem(SAVE_KEY);
+    const legacyBackup = localStorage.getItem(BACKUP_KEY);
+    if (legacy && !localStorage.getItem(profileSaveKey('1'))) {
+      localStorage.setItem(profileSaveKey('1'), legacy);
+    }
+    if (legacyBackup && !localStorage.getItem(profileBackupKey('1'))) {
+      localStorage.setItem(profileBackupKey('1'), legacyBackup);
+    }
+    localStorage.removeItem(SAVE_KEY);
+    localStorage.removeItem(BACKUP_KEY);
+  } catch (error) {
+    /* 旧存档迁移失败时保留当前浏览器可用状态 */
+  }
+}
 let storageAvailable = true;
 let recoveredFromBackup = false;
 let state = null;
@@ -5817,7 +5893,7 @@ function normalizeSave(raw) {
   });
   const rawClaims = raw.claims && typeof raw.claims === 'object' && !Array.isArray(raw.claims) ? raw.claims : {};
   ['normal', 'cn', 'west'].forEach((key) => {
-    clean.claims[key] = safeInteger(rawClaims[key], 0, 0, 999);
+    clean.claims[key] = safeInteger(rawClaims[key], 0, 0, 1);
   });
 
   const rawSupply = raw.supply && typeof raw.supply === 'object' ? raw.supply : {};
@@ -5846,7 +5922,7 @@ function loadState() {
   };
 
   try {
-    const primaryRaw = localStorage.getItem(SAVE_KEY);
+    const primaryRaw = localStorage.getItem(profileSaveKey());
     const primary = parseAndNormalize(primaryRaw);
     if (primary) return primary;
   } catch (error) {
@@ -5854,7 +5930,7 @@ function loadState() {
   }
 
   try {
-    const backupRaw = localStorage.getItem(BACKUP_KEY);
+    const backupRaw = localStorage.getItem(profileBackupKey());
     const backup = parseAndNormalize(backupRaw);
     if (backup) {
       recoveredFromBackup = true;
@@ -5871,17 +5947,17 @@ function persist() {
   if (!storageAvailable) return false;
   try {
     const json = JSON.stringify(state);
-    const previous = localStorage.getItem(SAVE_KEY);
+    const previous = localStorage.getItem(profileSaveKey());
     if (previous && previous !== json) {
       // 只备份可解析的旧存档，避免把损坏内容覆盖进备份。
       try {
         JSON.parse(previous);
-        localStorage.setItem(BACKUP_KEY, previous);
+        localStorage.setItem(profileBackupKey(), previous);
       } catch (error) {
         /* 旧内容已损坏，不覆盖上一份备份 */
       }
     }
-    localStorage.setItem(SAVE_KEY, json);
+    localStorage.setItem(profileSaveKey(), json);
     return true;
   } catch (error) {
     storageAvailable = false;
@@ -6239,7 +6315,7 @@ function renderCollection() {
 }
 
 function ensureSupplyFresh(options = {}) {
-  if (!state) return { changed: false, normal: 0, special: 0 };
+  if (!state) return { changed: false, advanced: false, normal: 0, special: 0 };
   if (!state.packs || typeof state.packs !== 'object') {
     state.packs = { five: INITIAL_FIVE_PACKS, normal: 5, cn: 0, west: 0 };
   }
@@ -6256,25 +6332,32 @@ function ensureSupplyFresh(options = {}) {
   const now = Date.now();
   let normal = 0;
   let special = 0;
+  let advanced = false;
 
   if (!Number.isFinite(state.supply.nextNormalAt)) state.supply.nextNormalAt = now + SUPPLY_NORMAL_MS;
   if (!Number.isFinite(state.supply.nextSpecialAt)) state.supply.nextSpecialAt = now + SUPPLY_SPECIAL_MS;
 
   let guard = 0;
   while (now >= state.supply.nextNormalAt && guard < 60) {
-    state.claims.normal = Math.min(999, (state.claims.normal || 0) + 1);
+    advanced = true;
+    if ((state.claims.normal || 0) < 1) {
+      state.claims.normal = 1;
+      normal += 1;
+    }
     state.supply.nextNormalAt += SUPPLY_NORMAL_MS;
-    normal += 1;
     guard += 1;
   }
   if (now >= state.supply.nextNormalAt) state.supply.nextNormalAt = now + SUPPLY_NORMAL_MS;
 
   guard = 0;
   while (now >= state.supply.nextSpecialAt && guard < 20) {
-    const kind = randomUnit() < .5 ? 'cn' : 'west';
-    state.claims[kind] = Math.min(999, (state.claims[kind] || 0) + 1);
+    advanced = true;
+    if ((state.claims.cn || 0) + (state.claims.west || 0) < 1) {
+      const kind = randomUnit() < .5 ? 'cn' : 'west';
+      state.claims[kind] = 1;
+      special += 1;
+    }
     state.supply.nextSpecialAt += SUPPLY_SPECIAL_MS;
-    special += 1;
     guard += 1;
   }
   if (now >= state.supply.nextSpecialAt) state.supply.nextSpecialAt = now + SUPPLY_SPECIAL_MS;
@@ -6286,7 +6369,7 @@ function ensureSupplyFresh(options = {}) {
       announce(`市场可领取：普通包 ${normal} 个，特别包 ${special} 个。`);
     }
   }
-  return { changed: generated > 0, normal, special };
+  return { changed: generated > 0, advanced, normal, special };
 }
 
 function claimSupply(kind) {
@@ -6473,6 +6556,7 @@ function renderAll() {
   renderCollection();
   renderMarket();
   renderAchievements();
+  syncProfileSelect();
 }
 
 function checkAchievements(options = {}) {
@@ -7408,11 +7492,11 @@ function setCurrentFilter(filter) {
 function tickMarketClock() {
   if (!state) return;
   const supply = ensureSupplyFresh({ announce: false });
+  if (supply.advanced) persist();
   if (supply.changed) {
-    persist();
     renderMarket();
     renderAllMarketRelatedCounters();
-    announce('补给包已入库。');
+    announce('市场补给已到达，点击领取。');
   }
   renderSupplyTimers();
 }
@@ -7428,6 +7512,32 @@ function startMarketClock() {
   tickMarketClock();
 }
 
+function syncProfileSelect() {
+  const select = $('#profileSelect');
+  if (select && PROFILE_SLOTS.includes(activeProfile)) {
+    select.value = activeProfile;
+  }
+}
+
+function switchProfile(id) {
+  if (!storageAvailable || uiBusy || !PROFILE_SLOTS.includes(id) || id === activeProfile) return;
+  persist();
+  activeProfile = id;
+  try {
+    localStorage.setItem(PROFILE_KEY, id);
+  } catch (error) {
+    /* 存储不可用时仅切换当前内存档案 */
+  }
+  state = loadState();
+  ensureSupplyFresh({ announce: false });
+  currentFilter = 'ALL';
+  syncPoolVisibilityUI();
+  renderAll();
+  persist();
+  toast(`已切换到本机档案 ${id}，数据独立保存。`, 'success', '◈');
+  announce(`已切换到本机档案 ${id}。`);
+}
+
 function resetArchive() {
   state = defaultState();
   state.introSeen = true;
@@ -7435,8 +7545,12 @@ function resetArchive() {
   currentFilter = 'ALL';
 
   try {
-    localStorage.removeItem(SAVE_KEY);
-    localStorage.removeItem(BACKUP_KEY);
+    localStorage.removeItem(profileSaveKey());
+    localStorage.removeItem(profileBackupKey());
+    if (activeProfile === '1') {
+      localStorage.removeItem(SAVE_KEY);
+      localStorage.removeItem(BACKUP_KEY);
+    }
   } catch (error) {
     /* storage 不可用时忽略 */
   }
@@ -7445,14 +7559,18 @@ function resetArchive() {
   renderAll();
   closeModal($('#resetModal'));
   activateTab('draw', { scroll: true });
-  toast('档案已重置，重新开始收集吧。', 'success', '↺');
-  announce('本地档案已重置，图为抽卡页面。');
+  toast('当前本机档案已重置，其他档案不受影响。', 'success', '↺');
+  announce('当前本机档案已重置。');
 }
 
 function bindEvents() {
   $('#packButton')?.addEventListener('click', () => startPaidDraw('single'));
   $('#drawSingle')?.addEventListener('click', () => startPaidDraw('single'));
   $('#drawFive')?.addEventListener('click', () => startPaidDraw('five'));
+
+  $('#profileSelect')?.addEventListener('change', (event) => {
+    switchProfile(event.target.value);
+  });
 
   $('#supplyPacks')?.addEventListener('click', (event) => {
     const claimButton = event.target.closest('[data-claim-supply]');
@@ -7933,6 +8051,8 @@ async function initializeGame() {
   applyActivePool(poolInfo.songs, poolInfo);
 
   storageAvailable = detectStorage();
+  activeProfile = loadActiveProfile();
+  migrateLegacySave();
   state = loadState();
   ensureActivePackValid();
   // 读档完成后先校正隐藏款相关的可见数量，避免成就按含隐藏款的总数判定。

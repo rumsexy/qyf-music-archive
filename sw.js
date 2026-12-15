@@ -1,5 +1,5 @@
 ﻿/* 千亿分之一 · 音乐档案 —— 离线缓存 Service Worker */
-const CACHE = 'qyf-music-archive-v5';
+const CACHE = 'qyf-music-archive-v6';
 const CORE = [
   './',
   './index.html',
